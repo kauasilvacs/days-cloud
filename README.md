@@ -1,4 +1,4 @@
-<img src="docs/logo-days-cloud.png" alt="Days Cloud" width="320">
+<img src="docs/logo-days-cloud.png" alt="Days Cloud" width="420">
 
 # Days Cloud | Data Lake Serverless na AWS
 
